@@ -1,0 +1,35 @@
+ASSIGNMENT – QUICK INSTRUCTIONS
+
+1. Super Admin Registration
+   * First, the Super Admin registers using name, email, password, and confirm password.
+   * After successful registration, the Super Admin can access the admin panel.
+
+2. Super Admin → Invite Admin
+   * The Super Admin invites an Admin from the system.
+   * After receiving the invite, the Admin can log in.
+   * During invite Admin or member password will automatic generator between 1 to 8 characters.
+   * The Admin logs in using the provided email and password.
+
+3. Admin → Invite Admin / Member (Client)
+   * From the dashboard, the Admin can:
+     * Invite a new Admin
+     * Invite a new Member (Client)
+   * Invited users can log in to their respective panels.
+
+4. URL Generation
+   * The Admin can generate short URLs from the dashboard.
+   * Members can also generate short URLs after logging in.
+
+5. Access Control
+   * Each user can:
+     * View only their own generated URLs
+     * Download their URLs in CSV format
+   * Proper role-based access is implemented for:
+     * Super Admin
+     * Admin
+     * Member
+
+6. Summary
+   * The Super Admin manages all Admin accounts.
+   * Admins manage both Admins and Members.
+   * Both Admins and Members can generate short URLs.
